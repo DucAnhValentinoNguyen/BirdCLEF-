@@ -1,0 +1,30 @@
+# Core ML Framework (GPU Optimized)
+torch
+torchvision
+torchaudio
+
+# Data Manipulation & Analysis
+pandas
+numpy
+scikit-learn
+tqdm
+
+# Audio Processing
+librosa
+soundfile
+audioread
+
+# Visualization (for EDA)
+matplotlib
+seaborn
+IPython
+
+# Kaggle API & Utilities
+kaggle
+tensorboard
+EF
+
+pygbif
+
+
+timm

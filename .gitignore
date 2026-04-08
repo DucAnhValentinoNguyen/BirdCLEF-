@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (The big one!)
+bird/
+env/
+.env/
+bin/
+lib/
+share/
+
+# Data and Models (Keep these out of git, they are too big)
+*.csv
+*.ogg
+*.wav
+*.mp3
+*.pth
+*.h5
+*.onnx
+
+# OS generated files
+.DS_Store
+.ipynb_checkpoints/
+
+
+# Secrets
+.env
+keys.json
+
+# Large Data
+data/raw/
+data/processed/
+*.wav
+*.mp3
+*.flac
+
+# ML Checkpoints
+models/*.pt
+models/*.h5.env
+.env
+bird_env/
